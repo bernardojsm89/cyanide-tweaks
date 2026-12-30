@@ -1,17 +1,17 @@
 {
-  "repoName": "Vane Tweaks",
-  "author": "Vane",
+  "repoName": "BS Tweaks",
+  "author": "bernardojsm89",
   "tweaks": [
     {
-      "id": "com.vane.captura3dedos",
+      "id": "com.bs.captura3dedos",
       "name": "Captura 3 Dedos",
       "description": "Toca la pantalla de inicio con 3 dedos para hacer una captura. Para quitarlo, desactiva el gesto y aplica de nuevo, o haz respring.",
       "version": "1.0.0",
-      "author": "Vane",
+      "author": "bs",
       "symbol": "camera.viewfinder",
       "minIOS": "27.0",
       "maxIOS": "27.x",
-      "scriptURL": "https://raw.githubusercontent.com/TU-USUARIO/cyanide-tweaks/main/Captura3Dedos.js"
+      "scriptURL": "https://raw.githubusercontent.com/bernardojsm89/cyanide-tweaks/main/Captura3Dedos.js"
     }
   ]
 }
